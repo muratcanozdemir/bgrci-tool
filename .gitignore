@@ -1,0 +1,8 @@
+# never commit scans, signatures or screenshots
+*.pdf
+*.png
+*.jpg
+*.jpeg
+# built by node build.js
+bgrci-wegeunfall.html
+_site/
